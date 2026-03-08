@@ -5,6 +5,8 @@
   <title>EK_BornholmDriveService_Opret_korsel</title>
   <link rel="stylesheet" href="/css/stylesheet.css">
 </head>
+
+
 <body>
 
 
@@ -41,13 +43,12 @@
 
 <p></p>
 
-<div style="display: flex">
-  <div style="padding-top: 40px;">
-  </div>
 
+<div style="display: flex; align-items: flex-start; gap: 20px;">
+  <div style="padding-top: 40px;"></div>
 
   <!-- dropdowns -->
-  <form action="modtagersider/modtager.html">
+  <form id="korselForm">
     <div class="form-container">
 
       <div class="form-group">
@@ -69,6 +70,8 @@
         </select>
       </div>
 
+      <!--
+
       <div class="form-group">
         <label class="form-label" for="day">Dag:</label>
         <input type="text" id="day" name="day" value="01" class="form-input">
@@ -83,6 +86,13 @@
         <label class="form-label" for="year">År:</label>
         <input type="text" id="year" name="year" value="2026" class="form-input">
       </div>
+      -->
+
+      <div class="form-group">
+        <label class="form-label" for="date">Vælg dato</label>
+        <input type="date" id="date" name="date" class="form-input">
+      </div>
+
 
       <div class="form-group">
         <label class="form-label" for="time">Vælg tid</label>
@@ -101,7 +111,7 @@
       </div>
 
       <div class="form-group">
-        <button class="book-btn">Opret</button>
+        <button type="submit" class="book-btn">Opret</button>
       </div>
 
     </div>
@@ -109,11 +119,11 @@
 
   <!-- tabel -->
 
-
-  <table border="1" class="form-tabelcontainer">
+  <!--<table border="1" class="form-tabelcontainer"> -->
+  <table border="1" class="form-tabelcontainer" id="korselTabel">
     <thead>
     <tr>
-      <th>Rønneby</th>
+      <th>Rønne</th>
       <th>Valgt by</th>
       <th>Afgangs tider</th>
       <th>Dato</th>
@@ -121,6 +131,7 @@
     </tr>
     </thead>
     <tbody>
+    <!--
     <tr>
       <td></td>
       <td></td>
@@ -152,10 +163,13 @@
       </td>
 
     </tr>
+    -->
     </tbody>
   </table>
 </div>
 
+
+<script src="/js/script.js"></script>
 
 </body>
 <footer>
